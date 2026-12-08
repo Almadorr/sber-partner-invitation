@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Domclick//Partner Invitation//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:domclick-yakutsk-20261216@invitation.local
+DTSTAMP:20261204T050000Z
+DTSTART:20261216T070000Z
+SUMMARY:Встреча Сбера с партнёрами
+LOCATION:г. Якутск\, Окружная дорога\, дом 106
+DESCRIPTION:Партнёрское мероприятие для заст
+ ройщиков. Начало в 16:00 по времени Якутск
+ а.
+END:VEVENT
+END:VCALENDAR
