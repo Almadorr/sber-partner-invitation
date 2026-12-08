@@ -243,7 +243,7 @@
       </article>
     </section>
   </main>
-  <script src="./endpoint.js"></script>
+  <script src="./endpoint.js?v=2"></script>
   <script>
     const el = id => document.getElementById(id);
     const landing=el('landing'), invitation=el('invitation'), openButton=el('open-card');
@@ -284,7 +284,7 @@
         return data;
       } catch(e) {
         if(e instanceof TypeError || e instanceof SyntaxError || e.name==='AbortError')
-          throw new Error('Не удалось подтвердить сохранение. Попробуйте ещё раз.');
+          throw new Error('Не удалось подтвердить сохранение. Повторите попытку или ответьте организатору в WhatsApp.');
         throw e;
       } finally {clearTimeout(timeout);}
     }
